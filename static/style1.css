@@ -1,0 +1,270 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --pink: #e85fb193;
+  --accent-brown: #8b4e1e;
+  --btn: #fb0bdbb6;
+  --outline: #9f2386b6;
+  --white: #fff;
+  --card-bg: #ee087b;
+
+}
+body {
+  font-family: 'Lato', sans-serif;
+}
+nav{
+  background: var(--pink) !important;
+  position: fixed !important;
+  backdrop-filter: blur(8px) !important;
+  top: 0; left: 0; right: 0 !important;
+  z-index: 1000 !important;
+  width: 100% !important;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+
+}
+form{
+    display: flex;
+    flex-direction: row;
+
+}
+form ,btn{
+    padding: 0.3rem;
+}
+.navbar-collapse {
+    flex-grow: 1;
+    flex-basis: 100%;
+    align-items: center;
+    justify-content: center;
+    align-items: center;
+}
+.navbar-brand {
+    padding-top: var(--bs-navbar-brand-padding-y);
+    padding-bottom: var(--bs-navbar-brand-padding-y);
+    margin-right: var(--bs-navbar-brand-margin-end);
+    font-size: var(--bs-navbar-brand-font-size);
+    color: var(--bs-navbar-brand-color);
+    text-decoration: none;
+    white-space: nowrap;
+    padding: 0.5rem;
+}
+.btn{
+    background: var( --btn);
+    border: 2px solid var(--accent-brown);
+    padding: 0.3rem;
+    cursor: pointer;
+     transition: 0.7s ease;
+
+}
+.btn:hover{
+    background: var( --outline);
+    border: var(--outline);
+}
+.hero{
+    background-image: url("5th.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 100vh !important;
+    width: 100vw  !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card-link{
+    text-decoration: none;
+    color: var(--card-bg);
+    font-weight: bolder;
+    font-size: larger;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+
+}
+.card{
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 0.5rem;
+    border-radius: 15%;
+    color: var(--white);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+/* Login Card - Wahi Glass Effect jo pehle tha, bas design thora lamba hai */
+.login-card {
+  background-color: rgba(0, 0, 0, 0.5) !important; /* Apne pink text ko prominent karne ke liye dark transparent layer */
+  backdrop-filter: blur(10px);
+  padding: 45px 40px; /* Length barhane ke liye top/bottom padding zyada ki hai */
+  border-radius: 20px;
+  width: 100%;
+  max-width: 400px; /* Card ki width thori barhi ki hai */
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+.login-card h2 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 2rem;
+  text-align: center;
+}
+
+.login-card .subtitle {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #ddd;
+  margin-bottom: 30px;
+}
+
+/* Input Fields Box Styling */
+.input-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.input-group label {
+    display: flex;
+  font-size: 0.85rem;
+  margin-bottom: 8px;
+  letter-spacing: 0.5px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 9px 10px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  color: white;
+  font-size: 1rem;
+  outline: none;
+  box-sizing: border-box;
+  transition: 0.3s ease;
+}
+
+/* Input focus effect */
+.input-group input:focus {
+  border-color: var(--pink); /* Active hone par aap ka pink color chamkega */
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Solid Login Button */
+.login-btn {
+  width: 40%;
+  background-color: var(--pink); /* Navbar wala color combination matching ke liye */
+  color: white;
+  background: var( --btn);
+  border: 2px solid var(--accent-brown);
+  padding: 0.3rem;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.7s ease;
+
+}
+.login-btn:hover{
+    background: var( --outline);
+    border: var(--outline);
+}
+
+.login-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-2px); /* Halki si movement hover par */
+}
+
+/* Bottom Links - Jo sufaid background par bhi prominent rahein gy text-shadow ki wajah se */
+.card-links {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 25px;
+  font-size: 0.85rem;
+}
+
+.form-link {
+
+    text-decoration: none;
+    color: var(--card-bg) !important;
+    font-weight: bolder;
+    font-size: larger;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8) !important;
+}
+
+.form-link:hover {
+  text-decoration: underline !important;
+}
+.form1{
+ display: flex !important;
+ flex-direction: column !important;
+ justify-content: center !important;
+ align-items: center;
+
+}
+.hero1{
+  height: 100vh !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--pink) !important;
+  position: relative !important;
+  backdrop-filter: blur(8px) !important;
+  width: 100vw !important;
+  padding: 2rem;
+  overflow: hidden;
+}
+
+.main-footer {
+  /* Theme matching: Navbar aur card jaisa transparent look */
+  background-color: rgba(0, 0, 0, 0.5); 
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  
+  border-top: 1px solid rgba(255, 255, 255, 0.1); /* Halka sa upar border */
+  padding: 20px 0;
+  color: white;
+  width: 100%;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap; /* Mobile screen par wrap hone ke liye */
+  font-size: 0.9rem;
+}
+
+.footer-content p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.7); /* Thora soft white text */
+}
+
+.footer-links {
+  display: flex;
+  gap: 20px; /* Links ke beech ka fasla */
+}
+
+.footer-links a {
+text-decoration: none;
+    color: var(--card-bg);
+    font-weight: bolder;
+    font-size: larger;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+    transition: opacity 0.2s ease;
+    cursor: pointer;
+}
+
+.footer-links a:hover {
+  opacity: 0.8;
+  text-decoration: underline;
+}
+
+/* Mobile responsive banane ke liye */
+@media (max-width: 600px) {
+  .footer-content {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+}

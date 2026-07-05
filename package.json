@@ -1,0 +1,19 @@
+{
+  "name": "small-site",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Amna",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "body-parser": "^2.3.0",
+    "express": "^5.2.1",
+    "mongoose": "^9.7.3",
+    "nodemon": "^3.1.14",
+    "pug": "^3.0.4"
+  }
+}
